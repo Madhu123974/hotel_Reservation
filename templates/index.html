@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Luxury Hotel</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Luxury Hotel</h1>
+
+        <p>Experience Fine Dining & Elegant Ambience</p>
+
+        <a href="#reservation">
+            <button>Make Your Reservation</button>
+        </a>
+
+    </header>
+
+    <section class="about">
+
+        <h2>About Our Hotel</h2>
+
+        <p>
+            Welcome to Luxury Hotel, where elegance meets comfort.
+            Enjoy world-class dining, premium hospitality,
+            and unforgettable moments with your family and friends.
+        </p>
+
+    </section>
+
+    <section id="reservation">
+
+        <h2>Reserve Your Table</h2>
+
+        <form action="/reserve" method="POST">
+
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+
+            <input type="email" name="email" placeholder="Email" required>
+
+            <input type="date" name="date" required>
+
+            <input type="time" name="time" required>
+
+            <input type="number" name="guests" placeholder="No of Guests" required>
+
+            <button type="submit">
+                Reserve Now
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+
+</html>
